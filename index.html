@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vulnerability Scanner</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="circle circle1"></div>
+  <div class="circle circle2"></div>
+
+  <div class="container">
+
+    <h1>Vulnerability Scanner</h1>
+
+    <input type="text" id="target" placeholder="Enter Website or IP">
+
+    <button onclick="startScan()">Start Scan</button>
+
+    <div class="loading" id="loading">
+      <div class="loader"></div>
+      <p>Scanning Target...</p>
+    </div>
+
+    <div class="result" id="result"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
